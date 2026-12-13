@@ -948,6 +948,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open-source (MIT-0) AI agent skill and deterministic Python script that counts construction contract notice periods and flags knife-edge verdicts sensitive to a single rule.
   *GitHub: [truelinekits/notice-day-count](https://github.com/truelinekits/notice-day-count)*
 
+- **AI Archi-Tec Studio**
+  MIT-licensed Windows workspace that connects to Rhino, Grasshopper, AutoCAD, and Revit so designers can inspect open CAD/BIM files or request supported edits. AI features use a personal OpenRouter key.
+  *Website: [ai-arch.ir](https://ai-arch.ir/home) · GitHub: [MrHs6/ai-architec-studio](https://github.com/MrHs6/ai-architec-studio)*
+
 ## Digital Twins
 
 - **iTwin.js**
