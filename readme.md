@@ -949,7 +949,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   *GitHub: [truelinekits/notice-day-count](https://github.com/truelinekits/notice-day-count)*
 
 - **AI Archi-Tec Studio**
-  MIT-licensed Windows workspace that connects to Rhino, Grasshopper, AutoCAD, and Revit so designers can inspect open CAD/BIM files or request supported edits. AI features use a personal OpenRouter key.
+  MIT-licensed Windows desktop app for the AI Archi-Tec architecture platform. Connects AI to live Rhino, Grasshopper, AutoCAD and Revit documents for inspection, supported edits and exports, including selected-plan transfers from AutoCAD to Rhino.
   *Website: [ai-arch.ir](https://ai-arch.ir/home) · GitHub: [MrHs6/ai-architec-studio](https://github.com/MrHs6/ai-architec-studio)*
 
 ## Digital Twins
